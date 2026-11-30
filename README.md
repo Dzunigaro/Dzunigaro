@@ -10,9 +10,9 @@ intent -> route -> act with tools -> check -> remember
 
 ## Currently building: [Jarvis](https://github.com/Dzunigaro/jarvis-showcase)
 
-A voice-first agent that runs my own PC. It hears its name, controls the desktop and browser, reads the screen, keeps my day on track, works from my notes, and hands coding tasks to AI agents.
+My personal AI system, run by voice. It leads a team of AI agents (a lead, a builder and QA), manages its own models and servers, helps me build hardware with parametric CAD, uses my computer, keeps my day on track and reviews what it learned every night.
 
-https://github.com/user-attachments/assets/16b4cf62-1638-421b-9e94-96fca62ffc0b
+https://github.com/user-attachments/assets/30fbcb51-d81e-4879-9391-41f107bbd968
 
 <table>
   <tr>
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/16b4cf62-1638-421b-9e94-96fca62ffc0b
   </tr>
 </table>
 
-**[See the case study, architecture and full walkthrough](https://github.com/Dzunigaro/jarvis-showcase)**
+**[See the case study, a real session and a look inside](https://github.com/Dzunigaro/jarvis-showcase)**
 
 ## How I think about AI software
 
