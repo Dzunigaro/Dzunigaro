@@ -5,7 +5,7 @@
 Full-Stack AI Developer. Voice agents, browser and desktop automation, n8n workflows, and the web apps around them, end to end.
 
 ```text
-intent -> route the work -> act with tools -> check the result -> remember what matters
+intent -> route -> act with tools -> check -> remember
 ```
 
 ## Currently building: [Jarvis](https://github.com/Dzunigaro/jarvis-showcase)
