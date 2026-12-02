@@ -20,28 +20,28 @@ At an AI product agency, I build and ship custom internal web platforms for comp
 ```json
 {
   "ai_assistants": {
-    "what": "chat over a company's own data that answers questions and builds reports",
-    "example": "an assistant that turns a conversation into a versioned PowerPoint, Excel, Word or PDF that refreshes itself",
+    "what": "chat over a company's own data that answers and builds reports",
+    "example": "chat -> versioned PowerPoint / Excel / Word / PDF that refreshes",
     "industries": ["manufacturing", "research", "marketing", "tourism"]
   },
   "ai_search": {
     "what": "find the closest past work in years of documents",
-    "example": "sales engineers get the 5 most similar quotes out of 10 years of proposals instead of rebuilding one for 15+ hours",
+    "example": "top 5 similar quotes from 10 years of proposals, not 15 h of rework",
     "industries": ["industrial manufacturing"]
   },
   "intelligence_and_dashboards": {
-    "what": "live KPIs and analytics on top of the tools a company already uses",
-    "example": "235+ sources scraped daily, summarized by AI into an executive report",
-    "industries": ["electrical manufacturing", "property management", "tourism", "public sector"]
+    "what": "live KPIs and analytics on top of the tools a team already uses",
+    "example": "235+ sources scraped daily, summarized by AI for executives",
+    "industries": ["electrical", "property management", "tourism", "public sector"]
   },
   "validation_and_reconciliation": {
     "what": "check documents and numbers so people don't have to",
-    "example": "30,000-row sales files from Amazon, Shopify and Walmart reconciled into one report",
+    "example": "30,000-row Amazon / Shopify / Walmart files -> one sales report",
     "industries": ["consumer goods", "field service", "procurement"]
   },
   "workflow_automation": {
     "what": "n8n and code automations that remove a weekly chore",
-    "example": "timesheets turned into client bill descriptions and emailed to each lead",
+    "example": "timesheets -> client bill descriptions, emailed to each lead",
     "industries": ["professional services", "marketing"]
   }
 }
