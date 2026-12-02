@@ -20,29 +20,29 @@ At an AI product agency, I build and ship custom internal web platforms for comp
 ```json
 {
   "ai_assistants": {
-    "what": "chat over a company's own data that answers and builds reports",
-    "example": "chat -> versioned PowerPoint / Excel / Word / PDF that refreshes",
-    "industries": ["manufacturing", "research", "marketing", "tourism"]
+    "what": "chat over a company's own data, with reports",
+    "example": "chat -> versioned PPTX / XLSX / DOCX / PDF reports",
+    "industries": ["manufacturing", "research", "tourism"]
   },
   "ai_search": {
-    "what": "find the closest past work in years of documents",
-    "example": "top 5 similar quotes from 10 years of proposals, not 15 h of rework",
+    "what": "find the closest past work in years of docs",
+    "example": "top 5 similar quotes from 10 years of proposals",
     "industries": ["industrial manufacturing"]
   },
   "intelligence_and_dashboards": {
-    "what": "live KPIs and analytics on top of the tools a team already uses",
-    "example": "235+ sources scraped daily, summarized by AI for executives",
-    "industries": ["electrical", "property management", "tourism", "public sector"]
+    "what": "live KPIs on top of the tools a team uses",
+    "example": "235+ sources scraped daily, AI exec summary",
+    "industries": ["electrical", "real estate", "public sector"]
   },
   "validation_and_reconciliation": {
-    "what": "check documents and numbers so people don't have to",
-    "example": "30,000-row Amazon / Shopify / Walmart files -> one sales report",
+    "what": "check docs and numbers so people don't",
+    "example": "30k-row Amazon/Shopify/Walmart -> one report",
     "industries": ["consumer goods", "field service", "procurement"]
   },
   "workflow_automation": {
-    "what": "n8n and code automations that remove a weekly chore",
-    "example": "timesheets -> client bill descriptions, emailed to each lead",
-    "industries": ["professional services", "marketing"]
+    "what": "n8n and code that remove a weekly chore",
+    "example": "timesheets -> bill descriptions, emailed",
+    "industries": ["professional services"]
   }
 }
 ```
