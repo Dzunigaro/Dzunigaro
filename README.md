@@ -71,7 +71,7 @@ flowchart LR
 * irreversible actions wait for a human yes
 ```
 
-## On the side
+## Latest project
 
 **[Jarvis](https://github.com/Dzunigaro/jarvis-showcase)**: a voice-first AI that runs my own computer, a team of AI agents and itself.
 
