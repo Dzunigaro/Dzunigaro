@@ -1,63 +1,80 @@
-# Daniel Zuniga
-
-### I build AI systems that hear, decide, use tools, and show their work.
-
-Full-Stack AI Developer. Voice agents, browser and desktop automation, n8n workflows, and the web apps around them, end to end.
-
 ```text
-intent -> route -> act with tools -> check -> remember
+$ whoami
+Daniel Zuniga · Full-Stack AI Developer
+I build the internal platforms companies actually run on.
 ```
 
-## Currently building: [Jarvis](https://github.com/Dzunigaro/jarvis-showcase)
-
-My personal AI system, run by voice. It leads a team of AI agents (a lead, a builder and QA), manages its own models and servers, helps me build hardware with parametric CAD, uses my computer, keeps my day on track and reviews what it learned every night.
-
-https://github.com/user-attachments/assets/30fbcb51-d81e-4879-9391-41f107bbd968
+At an AI product agency, I build and ship custom internal web platforms for companies, from first call to production: data pipelines, AI assistants, dashboards and the automations around them.
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>73 ms</b><br><sub>a real "set the volume to 30" turn on the fast path, no model involved</sub></td>
-    <td align="center" width="25%"><b>3-rung brain</b><br><sub>Gemini, Claude, Groq, with automatic fallback</sub></td>
-    <td align="center" width="25%"><b>2 machines</b><br><sub>Linux GPU server runs the brain, Windows laptop does the hands</sub></td>
-    <td align="center" width="25%"><b>Taint gate</b><br><sub>web or email text can't trigger privileged tools in the same turn</sub></td>
+    <td align="center" width="25%"><b>19</b><br><sub>client projects shipped or maintained</sub></td>
+    <td align="center" width="25%"><b>1</b><br><sub>shared engine behind all of them</sub></td>
+    <td align="center" width="25%"><b>10+</b><br><sub>industries, from manufacturing to the public sector</sub></td>
+    <td align="center" width="25%"><b>235+</b><br><sub>sources one platform scrapes and summarizes daily</sub></td>
   </tr>
 </table>
 
-**[See the case study, a real session and a look inside](https://github.com/Dzunigaro/jarvis-showcase)**
+## What I ship
 
-## How I think about AI software
+```json
+{
+  "ai_assistants": {
+    "what": "chat over a company's own data that answers questions and builds reports",
+    "example": "an assistant that turns a conversation into a versioned PowerPoint, Excel, Word or PDF that refreshes itself",
+    "industries": ["manufacturing", "research", "marketing", "tourism"]
+  },
+  "ai_search": {
+    "what": "find the closest past work in years of documents",
+    "example": "sales engineers get the 5 most similar quotes out of 10 years of proposals instead of rebuilding one for 15+ hours",
+    "industries": ["industrial manufacturing"]
+  },
+  "intelligence_and_dashboards": {
+    "what": "live KPIs and analytics on top of the tools a company already uses",
+    "example": "235+ sources scraped daily, summarized by AI into an executive report",
+    "industries": ["electrical manufacturing", "property management", "tourism", "public sector"]
+  },
+  "validation_and_reconciliation": {
+    "what": "check documents and numbers so people don't have to",
+    "example": "30,000-row sales files from Amazon, Shopify and Walmart reconciled into one report",
+    "industries": ["consumer goods", "field service", "procurement"]
+  },
+  "workflow_automation": {
+    "what": "n8n and code automations that remove a weekly chore",
+    "example": "timesheets turned into client bill descriptions and emailed to each lead",
+    "industries": ["professional services", "marketing"]
+  }
+}
+```
 
-The interesting part starts after the model produces text. A request should end in a result you can see: a task done in the browser, a window moved, a workflow run, a decision surfaced.
+## How it's built
 
-- **Don't pay a model to do a regex's job.** Predictable requests take a deterministic path. Models handle ambiguity and planning.
-- **Route by capability, latency and cost.** The cheapest model that can do the job goes first.
-- **Narrow tools, real feedback, clear approval lines.** Agents check what actually happened, and irreversible actions wait for a yes.
-- **Memory is a product feature.** Durable notes and decisions beat an ever-growing chat transcript.
-- **Build the interface that earns trust.** People should be able to see, interrupt and correct what the system is doing.
+Every platform runs on one modular engine, so a new client starts from working auth, roles and AI chat instead of a blank repo.
 
-## What I build
+```mermaid
+flowchart LR
+  Core["Shared engine<br/>FastAPI + plugin modules"] --> Mods["Modules<br/>auth · roles · AI chat · artifacts · analytics · data store"]
+  Mods --> A["Branded platform<br/>client A"]
+  Mods --> B["Branded platform<br/>client B"]
+  Mods --> C["... and more"]
+```
 
-| | |
-|---|---|
-| **AI agents that use tools** | browser, desktop, APIs, data, coding-agent workflows |
-| **Voice interfaces** | wake word, streaming speech, barge-in, natural replies |
-| **Automation that holds up** | n8n, integrations, scrapers, scheduled jobs, guardrails |
-| **Full-stack AI products** | FastAPI backends, React frontends, real-time state, deployment |
+`Python` `FastAPI` `React` `TypeScript` `Supabase` `PostgreSQL` `n8n` `Claude` `Gemini` `Render` `Vercel`
 
-<details>
-<summary><b>Working set</b></summary>
-<br>
+## How I work
 
-**AI and voice:** Claude · Gemini · Groq · local models · Pipecat · Whisper · tool use<br>
-**Backend and data:** Python · FastAPI · Node.js · Supabase · PostgreSQL · SQLite<br>
-**Frontend:** React · Vite · TypeScript<br>
-**Automation:** n8n · browser automation · Windows UI Automation · scrapers<br>
-**Infrastructure:** Linux · Docker · Tailscale
+```text
+* keep the engine shared, keep each client's changes in its own instance
+* don't pay a model to do a regex's job
+* the tool should fit the team's day, not the other way around
+* ship small, get it in front of the user, iterate on real feedback
+* irreversible actions wait for a human yes
+```
 
-</details>
+## On the side
 
-## Let's build something useful
+**[Jarvis](https://github.com/Dzunigaro/jarvis-showcase)**: a voice-first AI that runs my own computer, a team of AI agents and itself.
 
-I take freelance work on AI agents, automation, voice interfaces and full-stack products.
+---
 
-**[Work with me on Upwork](https://www.upwork.com/freelancers/~01ed1ffc65a2adfed6)**
+Available for freelance work: **[Upwork](https://www.upwork.com/freelancers/~01ed1ffc65a2adfed6)**
